@@ -190,8 +190,8 @@ export default function GuidePage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Take it with you</h2>
             <p className="mt-3 text-lg leading-8 text-[#2c2a1c]">
-              Written by Costa Henry, a nurse and digital builder in Dar es Salaam. Questions or
-              corrections? Write to{" "}
+              Written by Costa Henry, Medical Personnel and digital builder in Dar es Salaam.
+              Questions or corrections? Write to{" "}
               <a href="mailto:hello@justcosta.org" className="font-bold underline underline-offset-4">
                 hello@justcosta.org
               </a>
