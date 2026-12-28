@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import {
   ArrowUpRight,
   BarChart3,
+  BookOpen,
   BrainCircuit,
   BriefcaseBusiness,
   Building2,
@@ -65,6 +66,17 @@ const projects: Project[] = [
     tech: ["Apple", "Samsung", "Google Pixel", "Accessories", "Audio"],
     link: "https://www.instagram.com/iphonesmwenge/",
     linkLabel: "Visit on Instagram",
+  },
+  {
+    title: "The Vibe Coder’s Guide",
+    status: "Free PDF",
+    live: true,
+    icon: BookOpen,
+    description:
+      "39 engineering topics in plain language, for people who build apps with AI and don’t write code. Each page explains what a topic means, what goes wrong and what to ask your builder.",
+    tech: ["Free guide", "48 pages", "App safety"],
+    link: "/guide",
+    linkLabel: "Get the guide",
   },
   {
     title: "JustCosta Portfolio",
