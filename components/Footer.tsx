@@ -7,6 +7,7 @@ const links = [
   { name: "Skills", href: "/#skills" },
   { name: "Services", href: "/#services" },
   { name: "FastMed", href: "/clinical-assistant" },
+  { name: "Free guide", href: "/guide" },
   { name: "Contact", href: "/#contact" },
 ];
 
